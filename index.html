@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kgothatso Mashaba - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="code-symbol">&lt;/&gt;</div>
+            <div class="loading-text">Loading Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">KM</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="profile-image-wrapper">
+                    <img src="attached_assets/IMG-20250731-WA0029_1754199693831.jpg" alt="Kgothatso Mashaba" class="profile-image">
+                </div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name">Kgothatso Mashaba</span>
+                </h1>
+                <p class="hero-subtitle">Computer Science Graduate | Software Developer</p>
+                <p class="hero-description">Passionate about creating innovative solutions and eager to contribute to dynamic tech environments</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        Get In Touch
+                    </a>
+                    <a href="#" class="btn btn-secondary" id="download-cv">
+                        <i class="fas fa-download"></i>
+                        Download CV
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about slide-up">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text slide-left">
+                    <p class="about-description">
+                        I am a final-year Diploma in Computer Science student at Tshwane University of Technology, 
+                        eager to apply my skills in real-world environments. Passionate about software development 
+                        and problem-solving, I am looking to grow in a dynamic tech environment where I can contribute 
+                        and learn.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item stagger-item">
+                            <i class="fas fa-map-marker-alt bouncing-icon"></i>
+                            <span>Pretoria North, South Africa</span>
+                        </div>
+                        <div class="detail-item stagger-item">
+                            <i class="fas fa-phone bouncing-icon"></i>
+                            <span>082 931 9553</span>
+                        </div>
+                        <div class="detail-item stagger-item">
+                            <i class="fas fa-envelope bouncing-icon"></i>
+                            <span>kgothatsomashaba27@gmail.com</span>
+                        </div>
+                        <div class="detail-item stagger-item">
+                            <i class="fab fa-github bouncing-icon"></i>
+                            <a href="https://github.com/codex-kg" target="_blank">github.com/codex-kg</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="languages slide-right">
+                    <h3>Languages</h3>
+                    <div class="language-list">
+                        <div class="language-item stagger-item">
+                            <span class="language-name">English</span>
+                            <span class="language-level">Fluent</span>
+                        </div>
+                        <div class="language-item stagger-item">
+                            <span class="language-name">Setswana</span>
+                            <span class="language-level">Fluent</span>
+                        </div>
+                        <div class="language-item stagger-item">
+                            <span class="language-name">Sepedi</span>
+                            <span class="language-level">Fluent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills fade-in-scale">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category stagger-item">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category stagger-item">
+                    <h3>Backend Development</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Node.js</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Firebase</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Database Design</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Job Matching Platform</h3>
+                        <p>Web application connecting job seekers with small businesses</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <h3>Job Matching Platform</h3>
+                        <p>A comprehensive web application designed to bridge the gap between job seekers and small businesses. Features include user authentication, job posting, application tracking, and real-time notifications.</p>
+                        <div class="project-features">
+                            <li>User Authentication System</li>
+                            <li>Real-time Job Matching</li>
+                            <li>Application Tracking</li>
+                            <li>Responsive Design</li>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/codex-kg" class="project-link">
+                                <i class="fab fa-github"></i>
+                                View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Portfolio Website</h3>
+                        <p>Interactive portfolio showcasing programming skills</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern, interactive portfolio website featuring animations, responsive design, and interactive elements to showcase technical skills and projects.</p>
+                        <div class="project-features">
+                            <li>Animated Sections</li>
+                            <li>Interactive Quiz</li>
+                            <li>Responsive Design</li>
+                            <li>Smooth Transitions</li>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Programming Knowledge Quiz</h2>
+            <div class="quiz-container">
+                <div class="quiz-intro" id="quiz-intro">
+                    <h3>Test Your Programming Knowledge</h3>
+                    <p>Take this interactive quiz to see how well you know programming concepts!</p>
+                    <div class="quiz-features">
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>5 Questions</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Programming Topics</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Instant Results</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="start-quiz">
+                        <i class="fas fa-play"></i> Start Quiz
+                    </button>
+                </div>
+                
+                <div class="quiz-content" id="quiz-content" style="display: none;">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <span class="question-counter" id="question-counter">1/5</span>
+                        </div>
+                    </div>
+                    
+                    <div class="question-container">
+                        <h3 class="question-text" id="question-text"></h3>
+                        <div class="options-container" id="options-container"></div>
+                    </div>
+                    
+                    <div class="quiz-buttons">
+                        <button class="btn btn-secondary" id="next-question" style="display: none;">
+                            <i class="fas fa-arrow-right"></i> Next Question
+                        </button>
+                        <button class="btn btn-submit" id="submit-answer" style="display: none;">
+                            <i class="fas fa-check"></i> Submit Answer
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="quiz-results" id="quiz-results" style="display: none;">
+                    <h3>Quiz Completed!</h3>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span class="score-text" id="final-score">0/5</span>
+                        </div>
+                    </div>
+                    <p class="score-message" id="score-message"></p>
+                    <button class="btn btn-primary" id="restart-quiz">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm actively seeking internship and work-integrated learning opportunities. Let's discuss how I can contribute to your team!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:kgothatsomashaba27@gmail.com">kgothatsomashaba27@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+27829319553">082 931 9553</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <span>Pretoria North, South Africa</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/codex-kg" target="_blank">github.com/codex-kg</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Kgothatso Mashaba. All rights reserved.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/codex-kg" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:kgothatsomashaba27@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="quiz.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
